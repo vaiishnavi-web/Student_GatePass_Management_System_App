@@ -1,0 +1,11 @@
+:root {
+  --bg: #eef1f6; --card: #fff; --text: #1b2540; --muted: #6b7590; --line: #e4e8f0;
+  --navy: #10246b; --blue: #1a4fd6; --head: #f1f3f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0f1424; --card: #171e33; --text: #e8ecf8; --muted: #98a3c2; --line: #2a3350; --navy: #9db6ff; --head: #1d2540; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", system-ui, sans-serif; font-size: 14px; }
+
+:root[data-theme="dark"] { --bg: #0f1424; --card: #171e33; --text: #e8ecf8; --muted: #98a3c2; --line: #2a3350; --navy: #9db6ff; --head: #1d2540; }
